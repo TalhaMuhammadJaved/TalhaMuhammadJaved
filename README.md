@@ -57,14 +57,6 @@ A weather app for mobile.
 A to-do list app with screen routing.
 **Stack:** Flutter, Dart
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=TalhaMuhammadJaved&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TalhaMuhammadJaved&layout=compact&theme=tokyonight)
-
-![Streak](https://streak-stats.demolab.com?user=TalhaMuhammadJaved&theme=tokyonight)
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
 
